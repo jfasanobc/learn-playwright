@@ -1,0 +1,20 @@
+{
+  "name": "learn-playwright",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.10.1"
+  },
+  "packageManager": "pnpm@10.22.0",
+  "engineStrict": true,
+  "engines": {
+    "node": ">=24.9.0"
+  }
+}
